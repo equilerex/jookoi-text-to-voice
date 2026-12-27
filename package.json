@@ -1,0 +1,33 @@
+{
+  "name": "jookoi-text-to-voice",
+  "version": "0.3.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Written scripts in, acted voiceovers out. Local, with voices you record yourself",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node src/cli.js",
+    "app": "node src/cli.js app",
+    "narrate": "node src/cli.js narrate",
+    "redo": "node src/cli.js redo",
+    "card": "node src/cli.js card",
+    "index": "node src/cli.js index",
+    "fold": "node src/cli.js fold",
+    "texts": "node src/cli.js texts",
+    "titles": "node src/cli.js titles",
+    "tidy": "node src/cli.js tidy",
+    "listen": "node src/cli.js listen",
+    "play": "node src/cli.js play",
+    "new": "node src/cli.js new",
+    "voice:make": "node src/cli.js voice:make",
+    "voice:design": "node src/cli.js voice:design",
+    "voices": "node src/cli.js voices",
+    "split": "node src/cli.js split",
+    "private": "node src/cli.js private",
+    "stats": "node src/cli.js stats",
+    "failures": "node src/cli.js failures",
+    "check": "node src/cli.js check",
+    "test": "node --test"
+  }
+}

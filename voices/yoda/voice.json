@@ -1,0 +1,8 @@
+{
+  "reference": "reference.wav",
+  "passage": {
+    "character": "A quirky, playful, mischievous little elder with a small, reedy, amused voice.",
+    "pace": "Speak lightly in short, curious phrases with cheerful little pauses."
+  },
+  "lowestMatch": 0.4
+}

@@ -1,0 +1,8 @@
+{
+  "reference": "reference.wav",
+  "passage": {
+    "character": "An overjoyed, casual Australian wildlife presenter,",
+    "pace": "Speak with lively, bouncing energy and clear swings in pitch."
+  },
+  "lowestMatch": 0.4
+}

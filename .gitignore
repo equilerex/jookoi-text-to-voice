@@ -1,0 +1,27 @@
+.env
+engine/
+models/
+output/
+node_modules/
+__pycache__/
+.idea/
+*.lnk
+.claude/*
+!.claude/launch.json
+# Private notes: architecture, plans, work items, source texts.
+_jookoi-*
+_architecture/
+.git-private/
+# Recordings are never in git.
+*.wav
+*.mp3
+# Of a voice, only its character and its brief. Recordings, clip words and copies stay private.
+voices/*/*
+!voices/*/voice.json
+!voices/*/direction.md
+!voices/*/writing.md
+# Scripts are public. Tries, copies and the settings of your own SD card are not.
+narrations/*
+!narrations/*.md
+narrations/Single runs.md
+narrations/*-regen*.md

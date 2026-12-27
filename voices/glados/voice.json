@@ -1,0 +1,9 @@
+{
+  "reference": "reference.wav",
+  "passage": {
+    "character": "A composed, sarcastic grown woman, quietly unhinged.",
+    "pace": "Speak at a moderate, natural conversational pace, neither rushed nor drawn out."
+  },
+  "passageEffect": "flat-notes",
+  "lowestMatch": 0.4
+}
